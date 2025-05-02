@@ -5,10 +5,8 @@
 
 <h1 align="center">Welcome to assistant.nvim wiki!</h1>
 
-<h2>Pages</h2>
+<h2 align="center">Pages</h2>
 
-<ol>
-  <li>
-    <a href="#">CUSTOMIZATION</a>
-  </li>
-</ol>
+<div align="center">
+  <a href="https://github.com/A7Lavinraj/assistant.nvim/wiki/CUSTOMIZATION">CUSTOMIZATION</a>
+</div>
