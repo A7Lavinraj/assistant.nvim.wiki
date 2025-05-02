@@ -1,4 +1,4 @@
-## MAPPINGS CUSTOMIZATION
+## Mappings
 
 Mappings can be customized by `mappings` key in the plugin options
 
@@ -30,7 +30,7 @@ every UI component can have mappings for `normal`, `insert` and `visual` mode, B
 
 For left hand side of the mapping you can either pass an `action` or a `function` which will get invoke on key press. You can also explore builtin actions [here](https://github.com/A7Lavinraj/assistant.nvim/blob/main/lua/assistant/actions.lua)
 
-## COMMANDS CUSTOMIZATION
+## Commands
 
 By default assistant comes with general commands for `cpp` and `python` files. Below are the snippets for `cpp` and `python` command:
 
