@@ -14,6 +14,62 @@ Mappings can be customized by `mappings` key in the plugin options
   }
 ```
 
+### Default mappings
+
+```lua
+local default_mappings = {
+  picker = {
+    n = {
+      ['?'] = actions.which_key,
+      ['q'] = actions.close_current,
+      ['<ESC>'] = actions.close_current,
+      ['<C-c>'] = actions.close_current,
+    },
+  },
+  panel = {
+    n = {
+      ['?'] = actions.which_key,
+      ['q'] = actions.close_current,
+      ['<ESC>'] = actions.close_current,
+      ['<C-c>'] = actions.close_current,
+      ['i'] = actions.run_interactive,
+      ['r'] = actions.run_testcases,
+      ['s'] = actions.toggle_cur_selection,
+      ['a'] = actions.toggle_all_selection,
+      ['c'] = actions.create_new_testcase,
+      ['d'] = actions.remove_testcases,
+      ['e'] = actions.patch_testcase,
+      ['<C-l>'] = actions.focus_previewer,
+    },
+  },
+  previewer = {
+    n = {
+      ['?'] = actions.which_key,
+      ['q'] = actions.close_current,
+      ['<ESC>'] = actions.close_current,
+      ['<C-c>'] = actions.close_current,
+      ['<C-h>'] = actions.focus_panel,
+    },
+  },
+  dialog = {
+    n = {
+      ['?'] = actions.which_key,
+      ['q'] = actions.close_current,
+      ['<ESC>'] = actions.close_current,
+      ['<C-c>'] = actions.close_current,
+    },
+  },
+  patcher = {
+    n = {
+      ['?'] = actions.which_key,
+      ['q'] = actions.close_current,
+      ['<ESC>'] = actions.close_current,
+      ['<C-c>'] = actions.close_current,
+    },
+  },
+}
+```
+
 every UI component can have mappings for `normal`, `insert` and `visual` mode, Below is an example of setting up new mapping in `normal` mode for picker component
 
 ```lua
