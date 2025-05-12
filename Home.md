@@ -5,6 +5,11 @@
 
 <h1 align="center">Welcome to assistant.nvim wiki!</h1>
 
-<div align="center">
-  <a href="https://github.com/A7Lavinraj/assistant.nvim/wiki/CUSTOMIZATION">CUSTOMIZATION</a>
-</div>
+<ul>
+  <li>
+    <a href="https://github.com/A7Lavinraj/assistant.nvim/wiki/Customization">Customization</a>
+  </li>
+  <li>
+    <a href="https://github.com/A7Lavinraj/assistant.nvim/wiki/Showcase">Showcase</a>
+  </li>
+</ul>
